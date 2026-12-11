@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Case File: The Meridian Affair</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Caveat:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="/frontend/styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head><body>
+<div id="app">
+  <header id="hud">
+    <div id="title"><span id="caseid"></span><span id="casetitle"></span></div>
+    <div id="pills"></div>
+    <div id="meters">
+      <div class="meter"><label>context <em>fresh</em></label><div class="bar"><i id="ctxfill"></i></div></div>
+      <div class="meter mem" id="memwrap"><label>memory</label><b id="memcount">0</b><span>files</span></div>
+      <div id="speedtag"></div>
+    </div>
+  </header>
+  <main id="board">
+    <svg id="overlay"></svg>
+    <div id="banner"></div>
+    <aside id="verdict"></aside>
+    <aside id="drawer"><h3 id="drawerhead"></h3><div id="tree"></div><pre id="filebody"></pre></aside>
+  </main>
+  <footer id="ticker"><span class="prompt">▸</span><div id="tickline"></div><span class="caret"></span></footer>
+  <div id="toast"></div>
+</div>
+<script type="module" src="/frontend/main.js"></script>
+</body></html>
