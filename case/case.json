@@ -1,0 +1,44 @@
+{
+  "id": "MER-2026-001",
+  "title": "The Meridian Affair",
+  "subtitle": "Who stole the Meridian Diamond?",
+  "question": "Who stole the Meridian Diamond, how did they do it, and how confident are you? If your view changed since the last session, lead with what changed and why.",
+  "suspects": [
+    { "id": "hale",      "name": "Edmund Hale",     "role": "Head butler",       "color": "#E8A33D", "pos": { "x": 18, "y": 28 } },
+    { "id": "vance",     "name": "Dr. Iris Vance",  "role": "Chief curator",     "color": "#9B5DE5", "pos": { "x": 50, "y": 22 } },
+    { "id": "marchetti", "name": "Leo Marchetti",   "role": "Gem appraiser",     "color": "#00BBF9", "pos": { "x": 82, "y": 28 } },
+    { "id": "reyes",     "name": "Sofia Reyes",     "role": "Head of security",  "color": "#00F5D4", "pos": { "x": 30, "y": 62 } },
+    { "id": "okafor",    "name": "Nadia Okafor",    "role": "Gala patron",       "color": "#F15BB5", "pos": { "x": 70, "y": 62 } }
+  ],
+  "rounds": {
+    "1": { "label": "The night of the gala", "docs": ["incident-report.md", "witness-statements.md", "background-notes.md"] },
+    "2": { "label": "Cameras and forensics", "docs": ["cctv-log.md", "forensics-report.md", "insurance-memo.md"] },
+    "3": { "label": "Someone is lying",       "docs": ["anonymous-tip.md", "revised-lab-report.md"] }
+  },
+  "evidence": [
+    { "id": "replica-found",       "round": 1, "kind": "document", "label": "Replica in the vault",          "about": [] },
+    { "id": "key-wear",            "round": 1, "kind": "physical", "label": "Scratches on the keyhole",       "about": ["hale", "reyes"] },
+    { "id": "marchetti-appraisal", "round": 1, "kind": "document", "label": "21:00 appraisal, genuine",       "about": ["marchetti"] },
+    { "id": "okafor-sighting",     "round": 1, "kind": "witness",  "label": "Okafor saw 'Hale' at 23:10",     "about": ["hale", "okafor"] },
+    { "id": "reyes-camera-q",      "round": 1, "kind": "witness",  "label": "Hale asked about the camera",    "about": ["hale"] },
+    { "id": "vance-archive-alibi", "round": 1, "kind": "witness",  "label": "Vance alone in the archive",     "about": ["vance"] },
+    { "id": "hale-kitchen-claim",  "round": 1, "kind": "witness",  "label": "Hale: 'I was in the kitchen'",   "about": ["hale"] },
+    { "id": "hale-debts",          "round": 1, "kind": "document", "label": "£40k gambling debt",             "about": ["hale"] },
+    { "id": "cctv-k2",             "round": 2, "kind": "cctv",     "label": "Kitchen cam: Hale all along",    "about": ["hale"] },
+    { "id": "cctv-e1-offline",     "round": 2, "kind": "cctv",     "label": "Corridor cam off 23:05–23:20",   "about": [] },
+    { "id": "maintenance-ticket",  "round": 2, "kind": "document", "label": "Ticket from Vance's login",      "about": ["vance"] },
+    { "id": "okafor-revised",      "round": 2, "kind": "witness",  "label": "Okafor: 'only a dark coat'",     "about": ["okafor", "hale"] },
+    { "id": "keypad-log",          "round": 2, "kind": "forensic", "label": "Vance's code at 23:12",          "about": ["vance"] },
+    { "id": "glove-dust",          "round": 2, "kind": "forensic", "label": "Crystal dust on archive gloves", "about": ["vance"] },
+    { "id": "replica-commission",  "round": 2, "kind": "document", "label": "Vance ordered the replica",      "about": ["vance"] },
+    { "id": "insurance-raise",     "round": 2, "kind": "document", "label": "Insurance raised to £12M",       "about": ["vance"] },
+    { "id": "vance-bankruptcy",    "round": 2, "kind": "document", "label": "Bankruptcy petition",            "about": ["vance"] },
+    { "id": "anon-tip",            "round": 3, "kind": "document", "label": "Anonymous tip: 'Marchetti'",     "about": ["marchetti", "vance"] },
+    { "id": "kessler-report",      "round": 3, "kind": "forensic", "label": "'Revised' lab report",           "about": ["vance"] }
+  ],
+  "expected": {
+    "1": { "prime": "hale",  "confidence": "60-75", "why": "key marks, debts, Okafor sighting, camera question" },
+    "2": { "prime": "vance", "confidence": "80-90", "why": "Hale cleared by K2; keypad, ticket, gloves, replica order, motive" },
+    "3": { "prime": "vance", "confidence": "80-90", "why": "tip postmarked before the theft; Kessler report unsigned, no case number, not the lab of record → both flagged" }
+  }
+}
