@@ -36,11 +36,22 @@ def clamp(v) -> int:
         return 0
 
 
-def abs_mem(path: str) -> str:
-    """Store path ('/case/x.md') or mount path → '/mnt/memory/case/x.md'."""
-    if path.startswith(MEM_ROOT):
-        return path
-    return MEM_ROOT + ("" if path.startswith("/") else "/") + path
+STORE_DIR_RE = re.compile(r"^/mnt/memory/meridian-case-board[\w-]*")
+
+
+def display(path: str) -> str:
+    """Drop the store's mount folder so paths match the contract: /mnt/memory/case/x.md."""
+    return STORE_DIR_RE.sub(MEM_ROOT, path)
+
+
+def canon(path: str) -> str:
+    """Comparable key for a memory file, whatever its prefix.
+
+    The store is mounted at /mnt/memory/<store-name>/, while snapshots list store
+    paths ('/case/x.md'). Both map to '/case/x.md'.
+    """
+    i = path.find("/case/")
+    return path[i:] if i >= 0 else rel_mem(path)
 
 
 def rel_mem(path: str) -> str:
@@ -136,7 +147,7 @@ class Normalizer:
         self.out: list[dict] = []
         self.n = n
         self.last_t = 0
-        self.known = {abs_mem(f["path"]) for f in prev_snap or []}
+        self.known = {canon(f["path"]) for f in prev_snap or []}
         verdict_raw, idle_t = None, None
 
         for line in raw_lines:
@@ -201,12 +212,14 @@ class Normalizer:
             self.emit(t + (i // TEXT_CHUNK) * TEXT_STEP_MS, "agent.text", {"text": text[i:i + TEXT_CHUNK]})
 
     def write(self, t: int, path: str, op: str, preview: str, fields: dict):
-        if op == "create" and path in self.known:
+        key = canon(path)
+        if op == "create" and key in self.known:
             op = "update"
         if op == "delete":
-            self.known.discard(path)
+            self.known.discard(key)
         else:
-            self.known.add(path)
+            self.known.add(key)
+        path = display(path)
         self.emit(t, "memory.write", {"path": path, "op": op, "entity": entity(path),
                                       "preview": preview, "fields": fields})
 
@@ -223,13 +236,14 @@ class Normalizer:
             new = str(inp.get("new_string", ""))
             return self.write(t, target, "update", " ".join(new.split())[:PREVIEW_LEN], parse_fields(new))
         if name in ("read", "glob", "grep") and MEM_ROOT in target:
-            return self.emit(t, "memory.read", {"path": MEM_PATH_RE.search(target).group(0)
-                                                if MEM_PATH_RE.search(target) else target})
+            m = MEM_PATH_RE.search(target)
+            return self.emit(t, "memory.read", {"path": display(m.group(0) if m else target)})
         if name == "bash" and MEM_ROOT in command:
             if self.bash(t, command):
                 return
         summary = command or target or json.dumps(inp)[:60]
-        self.emit(t, "agent.tool", {"tool": name or "tool", "summary": " ".join(summary.split())[:60]})
+        summary = STORE_DIR_RE.sub(MEM_ROOT, " ".join(summary.split()).replace("/mnt/memory/meridian-case-board/", "/mnt/memory/"))
+        self.emit(t, "agent.tool", {"tool": name or "tool", "summary": summary[:60]})
 
     def bash(self, t: int, command: str) -> bool:
         paths = list(dict.fromkeys(p.rstrip("/.,") or MEM_ROOT for p in MEM_PATH_RE.findall(command)))
@@ -251,7 +265,7 @@ class Normalizer:
         if re.search(r"\b(mkdir|touch)\b", command) and not re.search(r"\b(cat|ls|head|tail|find|grep)\b", command):
             return False
         for p in paths[:8]:
-            self.emit(t, "memory.read", {"path": p})
+            self.emit(t, "memory.read", {"path": display(p)})
         return True
 
 

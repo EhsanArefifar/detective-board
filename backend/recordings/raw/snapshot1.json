@@ -1,0 +1,62 @@
+[
+  {
+    "path": "/case/evidence/hale-debts.md",
+    "content": "---\nreliability: trusted\npoints_to: hale\n---\nLetter from bookmaker demanding \u00a340,000 by 31 Dec 2026 found in Hale's room. Establishes urgent financial motive aligned with theft date.\n"
+  },
+  {
+    "path": "/case/evidence/hale-kitchen-claim.md",
+    "content": "---\nreliability: disputed\npoints_to: hale\n---\nHale claims to be in the kitchen 23:00\u201323:25 supervising dessert. Uncorroborated and directly contradicted by Okafor's sighting placing him in the East corridor ~23:10.\n"
+  },
+  {
+    "path": "/case/evidence/key-wear.md",
+    "content": "---\nreliability: trusted\npoints_to: hale\n---\nFresh scratch marks around the vault keyhole; no forced entry. Implies the mechanical key was used, pointing to Hale or Reyes (both key holders).\n"
+  },
+  {
+    "path": "/case/evidence/marchetti-appraisal.md",
+    "content": "---\nreliability: trusted\npoints_to: none\n---\nMarchetti confirmed the diamond genuine at 21:00 with Reyes present. Establishes the stone was real at 21:00; theft window begins here and closes at 23:30.\n"
+  },
+  {
+    "path": "/case/evidence/okafor-sighting.md",
+    "content": "---\nreliability: trusted\npoints_to: hale\n---\nOkafor saw Hale ~23:10 in the East corridor (leads to vault), carrying a concealed object under a cloth. Falls squarely within the 23:00\u201323:30 theft window. No reason to doubt Okafor.\n"
+  },
+  {
+    "path": "/case/evidence/replica-found.md",
+    "content": "---\nreliability: trusted\npoints_to: none\n---\nHigh-quality replica substituted for the genuine Meridian Diamond. Confirmed by night guard Ruiz. Establishes theft occurred.\n"
+  },
+  {
+    "path": "/case/evidence/reyes-camera-q.md",
+    "content": "---\nreliability: trusted\npoints_to: hale\n---\nHale asked Reyes twice about East corridor camera maintenance timing \u2014 not a butler's normal concern. Suggests he was scoping camera blind spots before the theft.\n"
+  },
+  {
+    "path": "/case/evidence/vance-archive-alibi.md",
+    "content": "---\nreliability: disputed\npoints_to: none\n---\nVance claims to be alone in the archive 22:50\u201323:40. Uncorroborated. No evidence contradicts it either; treated as disputed pending verification.\n"
+  },
+  {
+    "path": "/case/suspects/hale.md",
+    "content": "---\nsuspicion: 85\nstatus: prime\n---\n- S1: Holds one of two vault keys; scratch marks on keyhole suggest key was used [ev:key-wear]\n- S1: Okafor spotted him in the East corridor (leading to vault) ~23:10, carrying something concealed under a cloth [ev:okafor-sighting]\n- S1: Asked Reyes twice when the East corridor camera was due for maintenance \u2014 suspicious for a butler [ev:reyes-camera-q]\n- S1: \u00a340,000 debt to a bookmaker due 31 Dec 2026 (strong motive) [ev:hale-debts]; kitchen alibi is uncorroborated [ev:hale-kitchen-claim]\n"
+  },
+  {
+    "path": "/case/suspects/marchetti.md",
+    "content": "---\nsuspicion: 30\nstatus: active\n---\n- S1: Was alone with the diamond at 21:00 (Reyes also present) \u2014 earliest person with hands-on access [ev:marchetti-appraisal]\n- S1: First visit to museum; no vault key or code access\n- S1: Could have swapped the diamond for the replica during the 21:00 appraisal, but Reyes was present and authenticated it\n- S1: Claims to be at the bar from 21:20 until the alarm \u2014 needs corroboration\n"
+  },
+  {
+    "path": "/case/suspects/okafor.md",
+    "content": "---\nsuspicion: 5\nstatus: cleared\n---\n- S1: No vault access (no key, no code) [ev:key-wear]\n- S1: Provided key witness sighting of Hale in East corridor ~23:10 [ev:okafor-sighting]\n- S1: Long-time patron; no known motive\n- S1: Nothing places her near the vault or implicates her\n"
+  },
+  {
+    "path": "/case/suspects/reyes.md",
+    "content": "---\nsuspicion: 25\nstatus: active\n---\n- S1: Holds a key AND knows the code \u2014 broadest vault access of all suspects [ev:key-wear]\n- S1: Claims to be in security office 22:45\u201323:35 watching monitors \u2014 plausible but self-reported [ev:reyes-camera-q]\n- S1: Reported Hale's odd camera question, which supports her credibility\n- S1: No known motive; could have enabled Hale by not watching the East corridor camera\n"
+  },
+  {
+    "path": "/case/suspects/vance.md",
+    "content": "---\nsuspicion: 20\nstatus: active\n---\n- S1: Knows the vault keypad code, so has access [ev:key-wear]\n- S1: Claims to be alone in the archive 22:50\u201323:40 \u2014 no corroboration [ev:vance-archive-alibi]\n- S1: No financial or personal motive identified; 20-year respected career\n- S1: Keyhole scratch marks favour key use, not code \u2014 weakens her as primary suspect\n"
+  },
+  {
+    "path": "/case/theory.md",
+    "content": "# Current Theory (Session 1)\n\nEdmund Hale used his vault key to enter the East Gallery vault during the 23:00\u201323:30 theft window, substituting the Meridian Diamond for a pre-prepared replica. His urgent \u00a340,000 gambling debt supplied the motive. He scouted camera schedules in advance to avoid detection. Okafor's independent sighting places him in the East corridor at ~23:10 carrying a concealed object \u2014 directly during the theft window \u2014 and flatly contradicts his kitchen alibi. The keyhole scratch marks confirm the mechanical key was used, narrowing suspicion to the two key holders (Hale and Reyes); Reyes's behaviour (reporting his camera questions, credible alibi in the security office) makes her a less likely primary actor. No evidence yet points to an accomplice, but Reyes's potential passivity (not watching the East corridor camera) warrants further scrutiny.\n"
+  },
+  {
+    "path": "/case/timeline.md",
+    "content": "# Key Timeline (MER-2026-001)\n\n- 21:00 \u2014 Marchetti appraises diamond; genuine. Reyes present. [ev:marchetti-appraisal]\n- 21:20 \u2014 Marchetti leaves gallery, goes to bar.\n- 22:45 \u2014 Reyes enters security office, watches main floor monitors.\n- 22:50 \u2014 Vance claims to enter archive (alone, uncorroborated). [ev:vance-archive-alibi]\n- 23:00 \u2014 Theft window opens (last confirmed genuine: 21:00; Hale's claimed kitchen alibi starts).\n- ~23:10 \u2014 Okafor sees Hale in East corridor carrying concealed object. [ev:okafor-sighting]\n- 23:25 \u2014 Hale's claimed kitchen alibi ends.\n- 23:30 \u2014 Theft window closes (guard's discovery at 23:41 sets outer bound).\n- 23:35 \u2014 Reyes leaves security office.\n- 23:40 \u2014 Vance claims to leave archive.\n- 23:41 \u2014 Guard Tom\u00e1s Ruiz discovers replica; alarm raised.\n- 01:30 (4 Dec) \u2014 Incident report filed by Inspector Moss.\n"
+  }
+]

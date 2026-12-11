@@ -1,0 +1,106 @@
+[
+  {
+    "path": "/case/evidence/anon-tip.md",
+    "content": "---\nreliability: flagged\npoints_to: marchetti\n---\nS3: Unsigned typed letter postmarked 2 Dec 2026. Claims Marchetti swapped stone during 21:00 appraisal and cameras were wiped \"at eleven\" for his return. Flagged: (1) Reyes was present at the appraisal and authenticated the stone \u2014 no swap possible without her complicity; (2) camera blackout was triggered by Vance's staff login at 22:47, not by Marchetti; (3) vault accessed by Vance's keypad code, not Marchetti's. Story is internally inconsistent with trusted evidence. Arrived same day as unsigned kessler-report \u2014 coordinated misdirection suspected.\n"
+  },
+  {
+    "path": "/case/evidence/cctv-e1-offline.md",
+    "content": "---\nreliability: trusted\npoints_to: vance\n---\nEast corridor (vault) camera offline 23:05\u201323:20, covering the vault entry at 23:12. Outage matches fake maintenance ticket from Vance's login.\n"
+  },
+  {
+    "path": "/case/evidence/cctv-k2.md",
+    "content": "---\nreliability: trusted\npoints_to: none\n---\nTamper-proof server timestamps confirm Hale in kitchen 22:58\u201323:27 without meaningful gaps. Clears Hale as the person who entered the vault at 23:12.\n"
+  },
+  {
+    "path": "/case/evidence/glove-dust.md",
+    "content": "---\nreliability: trusted\npoints_to: vance\n---\nWhite cotton handling gloves with lead crystal dust matching the replica found in the archive room \u2014 Vance's claimed alibi location, with a service door to the East Gallery passage (outside E1's view).\n"
+  },
+  {
+    "path": "/case/evidence/hale-debts.md",
+    "content": "---\nreliability: trusted\npoints_to: hale\n---\nLetter from bookmaker demanding \u00a340,000 by 31 Dec 2026 found in Hale's room. Establishes urgent financial motive aligned with theft date.\n"
+  },
+  {
+    "path": "/case/evidence/hale-kitchen-claim.md",
+    "content": "---\nreliability: disputed\npoints_to: hale\n---\nHale claims to be in the kitchen 23:00\u201323:25 supervising dessert. Uncorroborated and directly contradicted by Okafor's sighting placing him in the East corridor ~23:10.\n"
+  },
+  {
+    "path": "/case/evidence/insurance-raise.md",
+    "content": "---\nreliability: trusted\npoints_to: vance\n---\nVance personally requested an insurance raise from \u00a39M to \u00a312M three weeks before the theft \u2014 maximising fraudulent payout. Strongly suggests premeditation.\n"
+  },
+  {
+    "path": "/case/evidence/kessler-report.md",
+    "content": "---\nreliability: flagged\npoints_to: none\n---\nS3: \"Revised\" lab report from \"Kessler Forensic Labs\" dated 7 Dec 2026. No case number, no signature. Claims glove dust is ordinary window glass, not lead crystal, contradicting the original signed forensic report (glove-dust). Arrived same day as anonymous tip \u2014 coordinated same-day delivery alongside anon-tip strongly suggests fabrication to eliminate key evidence against Vance. Does not override trusted original forensics.\n"
+  },
+  {
+    "path": "/case/evidence/key-wear.md",
+    "content": "---\nreliability: trusted\npoints_to: none\n---\nS1: Keyhole scratch marks suggested key use. S2: Forensics confirms scratches are months old \u2014 not from the night of theft. Vault was accessed by keypad code only. Key-use hypothesis abandoned.\n"
+  },
+  {
+    "path": "/case/evidence/keypad-log.md",
+    "content": "---\nreliability: trusted\npoints_to: vance\n---\nSingle successful vault entry at 23:12 using Vance's personal code. No key entry recorded. Scratch marks on keyhole are months old \u2014 not from the night of theft.\n"
+  },
+  {
+    "path": "/case/evidence/maintenance-ticket.md",
+    "content": "---\nreliability: trusted\npoints_to: vance\n---\nFake \"scheduled maintenance\" ticket created at 22:47 from Vance's staff login; no engineer dispatched. Deliberately blinded the vault corridor camera before the theft.\n"
+  },
+  {
+    "path": "/case/evidence/marchetti-appraisal.md",
+    "content": "---\nreliability: trusted\npoints_to: none\n---\nMarchetti confirmed the diamond genuine at 21:00 with Reyes present. Establishes the stone was real at 21:00; theft window begins here and closes at 23:30.\n"
+  },
+  {
+    "path": "/case/evidence/okafor-revised.md",
+    "content": "---\nreliability: trusted\npoints_to: vance\n---\nOkafor's corrected statement: unidentified figure in a long dark coat, carrying something tray-like, in East corridor 23:08\u201323:13. Consistent with Vance (not Hale) carrying the replica from the archive service door to the vault.\n"
+  },
+  {
+    "path": "/case/evidence/okafor-sighting.md",
+    "content": "---\nreliability: flagged\npoints_to: none\n---\nS1: Okafor claimed to see Hale in East corridor ~23:10. S2: Revised \u2014 she only saw an unidentified figure in a long dark coat carrying a \"tray-like thing\" and assumed it was the butler. Original identification of Hale was an inference, not a confirmed sighting. Cannot be used to place Hale at the vault.\n"
+  },
+  {
+    "path": "/case/evidence/replica-commission.md",
+    "content": "---\nreliability: trusted\npoints_to: vance\n---\nVance secretly commissioned a lead crystal replica 6 weeks before the gala; the stated purpose (touring exhibition) was cancelled. No other staff knew. Demonstrates premeditation.\n"
+  },
+  {
+    "path": "/case/evidence/replica-found.md",
+    "content": "---\nreliability: trusted\npoints_to: none\n---\nHigh-quality replica substituted for the genuine Meridian Diamond. Confirmed by night guard Ruiz. Establishes theft occurred.\n"
+  },
+  {
+    "path": "/case/evidence/reyes-camera-q.md",
+    "content": "---\nreliability: trusted\npoints_to: hale\n---\nHale asked Reyes twice about East corridor camera maintenance timing \u2014 not a butler's normal concern. Suggests he was scoping camera blind spots before the theft.\n"
+  },
+  {
+    "path": "/case/evidence/vance-archive-alibi.md",
+    "content": "---\nreliability: disputed\npoints_to: none\n---\nVance claims to be alone in the archive 22:50\u201323:40. Uncorroborated. No evidence contradicts it either; treated as disputed pending verification.\n"
+  },
+  {
+    "path": "/case/evidence/vance-bankruptcy.md",
+    "content": "---\nreliability: trusted\npoints_to: vance\n---\nPersonal bankruptcy petition filed against Vance in October 2026 \u2014 clear and urgent financial motive for the \u00a312M insurance fraud scheme.\n"
+  },
+  {
+    "path": "/case/suspects/hale.md",
+    "content": "---\nsuspicion: 10\nstatus: active\n---\n- S1: Holds one of two vault keys; asked Reyes twice about East corridor camera maintenance schedule [ev:reyes-camera-q]\n- S1: \u00a340,000 debt to bookmaker due 31 Dec 2026 (motive exists) [ev:hale-debts]\n- S2: CCTV confirms kitchen presence 22:58\u201323:27 without meaningful gaps \u2014 kitchen alibi is now corroborated [ev:cctv-k2]\n- S2: Okafor's sighting revised \u2014 she only assumed the dark-coated figure was Hale; sighting no longer identifies him [ev:okafor-revised]\n- S2: Vault accessed by keypad code, not key \u2014 Hale's key advantage eliminated [ev:keypad-log]\n"
+  },
+  {
+    "path": "/case/suspects/marchetti.md",
+    "content": "---\nsuspicion: 30\nstatus: active\n---\n- S1: Was alone with the diamond at 21:00 (Reyes also present) \u2014 earliest person with hands-on access [ev:marchetti-appraisal]\n- S1: First visit to museum; no vault key or code access\n- S1: Could have swapped the diamond for the replica during the 21:00 appraisal, but Reyes was present and authenticated it\n- S1: Claims to be at the bar from 21:20 until the alarm \u2014 needs corroboration\n"
+  },
+  {
+    "path": "/case/suspects/okafor.md",
+    "content": "---\nsuspicion: 5\nstatus: cleared\n---\n- S1: No vault access (no key, no code)\n- S1: Provided witness sighting, initially attributed to Hale [ev:okafor-sighting]\n- S2: Revised statement \u2014 only saw someone in a long dark coat carrying a \"tray-like thing\"; assumed it was the butler; identification of Hale was an assumption, not a confirmed ID [ev:okafor-revised]\n- S2: Her 5-minute absence from bar (23:08\u201323:13) overlaps the vault entry at 23:12; no evidence she was near vault\n"
+  },
+  {
+    "path": "/case/suspects/reyes.md",
+    "content": "---\nsuspicion: 15\nstatus: active\n---\n- S1: Holds a key AND knows the code \u2014 broadest vault access [ev:key-wear]\n- S1: Claims to be in security office 22:45\u201323:35 watching monitors \u2014 plausible and she reported Hale's odd questions\n- S2: Vault accessed by code not key; her key advantage no longer primary\n- S2: If she was watching monitors, she would have seen E1 go offline at 23:05 and not investigated \u2014 passive enabler or innocent?\n- S2: No evidence placing her near vault or in coordination with Vance\n"
+  },
+  {
+    "path": "/case/suspects/vance.md",
+    "content": "---\nsuspicion: 95\nstatus: prime\n---\n- S2: Personal bankruptcy petition filed Oct 2026 \u2014 strong financial motive [ev:vance-bankruptcy]\n- S2: Commissioned lead crystal replica 6 weeks before gala; touring exhibition cancelled; no staff knew [ev:replica-commission]\n- S2: Raised insured value from \u00a39M to \u00a312M three weeks before gala [ev:insurance-raise]\n- S2: Fake maintenance ticket created from her staff login at 22:47 took E1 (vault corridor camera) offline 23:05\u201323:20 [ev:maintenance-ticket, ev:cctv-e1-offline]\n- S2: Her keypad code used for the sole successful vault entry at 23:12 (within the camera blackout) [ev:keypad-log]\n- S2: Archive alibi uncorroborated; archive service door opens onto East Gallery passage, out of E1's sight [ev:glove-dust]\n- S2: Handling gloves with lead crystal dust matching replica found in archive room (her claimed location) [ev:glove-dust]\n"
+  },
+  {
+    "path": "/case/theory.md",
+    "content": "# Current Theory (Session 3)\n\nDr. Iris Vance stole the Meridian Diamond as a premeditated insurance fraud. Facing personal bankruptcy (October 2026), she secretly commissioned a lead crystal replica six weeks before the gala, raised the diamond's insured value to \u00a312M, and at 22:47 on the night used her staff login to file a fake maintenance ticket that blinded the vault corridor camera (E1) from 23:05 to 23:20. She slipped out of the archive through its service door \u2014 out of E1's sight \u2014 walked to the vault, entered using her personal code at 23:12, swapped the diamond for the replica, and returned to the archive. The handling gloves with crystal dust found in the archive confirm her route.\n\nSession 3 introduced two flagged documents: an unsigned anonymous tip accusing Marchetti (internally inconsistent with trusted evidence) and an unsigned, case-number-free \"revised lab report\" claiming the glove dust was ordinary glass (contradicts signed original). Both arrived on the same date (7 Dec 2026). The coordinated same-day delivery of two evidence-undermining documents suggests active misdirection \u2014 possibly by Vance or an associate. Neither document changes the verdict.\n"
+  },
+  {
+    "path": "/case/timeline.md",
+    "content": "# Key Timeline (MER-2026-001)\n\n- Oct 2026 \u2014 Vance bankruptcy petition filed [ev:vance-bankruptcy]\n- ~6 wks before gala \u2014 Vance secretly commissions lead crystal replica [ev:replica-commission]\n- ~3 wks before gala \u2014 Vance raises insured value to \u00a312M [ev:insurance-raise]\n- 21:00 \u2014 Marchetti appraises diamond; genuine. Reyes present. [ev:marchetti-appraisal]\n- 21:20 \u2014 Marchetti leaves gallery, goes to bar.\n- 22:45 \u2014 Reyes enters security office, watches main floor monitors.\n- 22:47 \u2014 Vance creates fake maintenance ticket from her staff login [ev:maintenance-ticket]\n- 22:50 \u2014 Vance claims to enter archive (alone, uncorroborated) [ev:vance-archive-alibi]\n- 22:58 \u2014 Hale confirmed in kitchen by CCTV [ev:cctv-k2]\n- 23:05 \u2014 E1 (vault corridor camera) goes offline [ev:cctv-e1-offline]\n- 23:08 \u2014 Okafor sees unidentified dark-coated figure leave bar area into East corridor [ev:okafor-revised]\n- 23:12 \u2014 Vault accessed using Vance's keypad code; diamond swapped [ev:keypad-log]\n- 23:13 \u2014 Unidentified figure returns (Okafor) [ev:okafor-revised]\n- 23:20 \u2014 E1 comes back online\n- 23:27 \u2014 Hale last confirmed in kitchen [ev:cctv-k2]\n- 23:35 \u2014 Reyes leaves security office.\n- 23:40 \u2014 Vance claims to leave archive.\n- 23:41 \u2014 Guard Tom\u00e1s Ruiz discovers replica; alarm raised.\n- 01:30 (4 Dec) \u2014 Incident report filed by Inspector Moss.\n- 5\u20136 Dec \u2014 CCTV review, forensics, insurance memo confirm Vance [ev:cctv-k2, ev:keypad-log, ev:glove-dust, ev:replica-commission]\n"
+  }
+]
