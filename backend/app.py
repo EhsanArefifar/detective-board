@@ -92,4 +92,6 @@ def memory():
 # Static mounts go last so the /api routes win.
 app.mount("/case", StaticFiles(directory=CASE_DIR), name="case")
 app.mount("/fixtures", StaticFiles(directory=ROOT / "fixtures"), name="fixtures")
+# index.html loads its assets as /frontend/..., which is how they resolve under `python -m http.server`.
+app.mount("/frontend", StaticFiles(directory=ROOT / "frontend", html=True), name="frontend-assets")
 app.mount("/", StaticFiles(directory=ROOT / "frontend", html=True), name="frontend")
