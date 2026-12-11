@@ -12,7 +12,7 @@ const rnd = (a, b) => a + Math.random() * (b - a);
 export class Board {
   constructor(el, svg, cs) { this.el = el; this.svg = svg; this.case = cs; this.sus = {}; cs.suspects.forEach(s => this.sus[s.id] = s); this.evDef = {}; cs.evidence.forEach(e => this.evDef[e.id] = e); this.build(); addEventListener('resize', () => this.layout()); }
   build() {
-    this.pol = {}; this.cards = {}; this.slots = {}; this.stacks = {}; this.strings = []; this.ring = null; this.ringId = null; this.z = 20; this.cluster = {}; this.ringSeed = Array.from({ length: 12 }, () => [rnd(-.07, .07), rnd(-.09, .09)]);
+    this.pol = {}; this.cards = {}; this.slots = {}; this.stacks = {}; this.strings = []; this.ring = null; this.ringId = null; this.z = 10; this.cluster = {}; this.ringSeed = Array.from({ length: 12 }, () => [rnd(-.07, .07), rnd(-.09, .09)]);
     this.el.querySelectorAll('.polaroid,.evcard,.note,#cursor').forEach(n => n.remove()); this.svg.innerHTML = '';
     this.case.suspects.forEach(s => {
       const p = document.createElement('div'); p.className = 'polaroid'; const ini = s.name.replace(/Dr\. /, '').split(' ').map(w => w[0]).join('');
@@ -59,7 +59,7 @@ export class Board {
     ids.forEach((id, i) => {
       if (this.cards[id] || !this.evDef[id]) return; const def = this.evDef[id], anchor = (def.about || []).find(a => this.sus[a]);
       const key = anchor || '_c', idx = this.cluster[key] = (this.cluster[key] ?? -1) + 1;
-      const el = document.createElement('div'); el.className = 'evcard';
+      const el = document.createElement('div'); el.className = 'evcard'; el.style.zIndex = ++this.z;
       el.innerHTML = `<i class="ti ${ICON[def.kind] || 'ti-file-text'} k"></i><div class="lb">${def.label}</div><span class="id">ev:${id}</span>`;
       this.el.appendChild(el); gsap.set(el, { rotation: rnd(-6, 6) });
       this.cards[id] = { el, anchor, idx, sign: idx % 2 ? 1 : -1 };

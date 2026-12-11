@@ -1,5 +1,6 @@
 import * as fx from './fx.js';
 const $ = s => document.querySelector(s);
+let topZ = 10; const front = el => { if (typeof el === 'string') el = $(el); el.style.zIndex = ++topZ; };
 let tickEl, textNode, cs;
 export function initUI(c) {
   cs = c; tickEl = $('#tickline'); newText();
@@ -19,7 +20,7 @@ export function speedTag(s) { const e = $('#speedtag'); e.textContent = s.toFixe
 let bannerTL;
 export function banner(n) {
   if (fx.isInstant()) return; const el = $('#banner'), txt = n === 1 ? 'SESSION 1 — empty memory' : `SESSION ${n} — new context window · same memory`;
-  bannerTL && bannerTL.kill(); el.style.display = 'flex'; el.textContent = ''; gsap.set(el, { clipPath: 'inset(0 0 0 0)' }); let i = 0;
+  bannerTL && bannerTL.kill(); front(el); el.style.display = 'flex'; el.textContent = ''; gsap.set(el, { clipPath: 'inset(0 0 0 0)' }); let i = 0;
   const o = { v: 0 }; bannerTL = gsap.timeline().to(o, { v: txt.length, duration: Math.max(txt.length * .03 / 1, .3) / Math.max(1, 1), ease: 'none', onUpdate: () => el.textContent = txt.slice(0, Math.round(o.v)) })
     .to({}, { duration: Math.max(1600 / fxSpeed, 700) / 1000 }).to(el, { clipPath: 'inset(0 0 0 100%)', duration: .4, onComplete: () => el.style.display = 'none' });
 }
@@ -29,15 +30,15 @@ export function showVerdict(v, session, sus, changedMind) {
   const el = $('#verdict'), s = sus[v.prime_suspect] || { name: v.prime_suspect, color: '#888' }, ini = (s.name || '?').replace(/Dr\. /, '').split(' ').map(w => w[0]).join('');
   el.querySelectorAll('.stamp').forEach(x => x.remove());
   el.innerHTML = `<h2>VERDICT · SESSION ${session}</h2><div class="vtop"><div class="vface"><div style="background:${s.color}">${ini}</div><small>${s.name}</small></div><div class="vconf">0</div></div><div class="vsum">${v.summary || ''}</div><ul>${(v.changed || []).map(c => `<li>→ ${c}</li>`).join('')}${(v.flags || []).map(f => `<li class="f">⚑ ${f.evidence}: ${f.reason}</li>`).join('')}</ul>`;
-  gsap.to(el, { x: 0, duration: fx.d(500), ease: 'power3.out' });
+  front(el); gsap.to(el, { x: 0, duration: fx.d(500), ease: 'power3.out' });
   const o = { v: 0 }, n = el.querySelector('.vconf'); gsap.to(o, { v: v.confidence || 0, duration: fx.d(1000), onUpdate: () => n.textContent = Math.round(o.v) + '%' });
   if (changedMind) setTimeout(() => fx.stamp(el, 'CHANGED MY MIND', 'red', true), fx.isInstant() ? 0 : 700 / fxSpeed);
 }
-export function toast(msg) { const t = $('#toast'); t.textContent = msg; t.style.display = 'block'; setTimeout(() => t.style.display = 'none', 4000); }
+export function toast(msg) { const t = $('#toast'); t.textContent = msg; front(t); t.style.display = 'block'; setTimeout(() => t.style.display = 'none', 4000); }
 let open = false, files = {}, diff = {};
 const norm = p => p.replace(/^\/mnt\/memory/, '');
 export function setDrawer(f, d) { files = f; diff = d; $('#drawerhead').textContent = `/mnt/memory · ${Object.keys(f).length} files · this is the agent's real memory store`; render(); }
-export function toggleDrawer() { open = !open; gsap.to('#drawer', { x: open ? 0 : '105%', duration: .4, ease: 'power2.out' }); }
+export function toggleDrawer() { open = !open; if (open) front('#drawer'); gsap.to('#drawer', { x: open ? 0 : '105%', duration: .4, ease: 'power2.out' }); }
 function render() {
   const tree = $('#tree'), has = (arr, p) => (arr || []).some(x => norm(x) === norm(p)), groups = {};
   Object.keys(files).sort().forEach(p => { const dir = norm(p).split('/').slice(0, -1).join('/') || '/'; (groups[dir] ||= []).push(p); });

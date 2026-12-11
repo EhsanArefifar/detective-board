@@ -44,7 +44,7 @@ function setSpeed(s) { speed = Math.max(.25, Math.min(8, s)); fx.setSpeed(speed)
 
 (async () => {
   cs = await (await fetch('/case/case.json')).json(); state = createState(cs);
-  board = new Board(document.getElementById('board'), document.getElementById('overlay'), cs); ui.initUI(cs); fx.setSpeed(speed); ui.setSpeedUI(speed);
+  board = new Board(document.getElementById('layer'), document.getElementById('overlay'), cs); ui.initUI(cs); fx.setSpeed(speed); ui.setSpeedUI(speed);
   source = mode === 'fixture' ? new FixtureSource(onEvent, speed) : new SseSource(onEvent, speed, mode === 'live' ? `/api/live?session=${q.get('session') || 1}` : null);
   await source.start(1);
 })().catch(e => console.error(e));

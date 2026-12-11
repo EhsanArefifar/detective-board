@@ -13,6 +13,7 @@
 #speedtag{position:absolute;right:0;top:50px;font-family:'Special Elite';color:#FFD166;opacity:0}
 #board{flex:1;position:relative;overflow:hidden;border:14px solid #3B2416;box-shadow:inset 0 0 40px rgba(0,0,0,.6);
 background:radial-gradient(circle at 20% 30%,#A97445 1px,transparent 2px) 0 0/23px 23px,radial-gradient(circle at 70% 60%,#D9A671 1.5px,transparent 2.5px) 0 0/31px 31px,radial-gradient(circle at 50% 50%,#A97445 1px,transparent 2px) 7px 11px/17px 17px,#C08A55}
+#layer{position:absolute;inset:0;z-index:1;isolation:isolate}
 #overlay{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:6}
 #overlay path{fill:none;stroke-linecap:round}
 .str-implicates{stroke:#E63946;stroke-width:3;filter:drop-shadow(0 1px 0 #8d1d27)}
@@ -35,14 +36,14 @@ background:radial-gradient(circle at 20% 30%,#A97445 1px,transparent 2px) 0 0/23
 .note svg.x{position:absolute;inset:0;width:100%;height:100%}.note svg.x line{stroke:#D62828;stroke-width:4;stroke-linecap:round;vector-effect:non-scaling-stroke}
 .stamp{position:absolute;left:50%;top:50%;margin:-22px 0 0 -80px;width:160px;text-align:center;font:22px 'Special Elite';color:#D62828;border:3px double #D62828;padding:6px;mix-blend-mode:multiply;z-index:9;pointer-events:none;background:rgba(255,255,255,.1)}
 .stamp.green{color:#2A9D8F;border-color:#2A9D8F}.stamp.big{font-size:44px;width:380px;margin-left:-190px}
-#banner{position:absolute;left:0;right:0;top:42%;height:90px;background:#000;color:#FFD166;font:30px 'Special Elite';display:none;align-items:center;justify-content:center;z-index:30;letter-spacing:1px}
-#verdict{position:absolute;right:20px;top:20px;width:370px;background:#E9C46A;color:#2a1d0e;padding:20px;border-radius:4px 14px 6px 6px;box-shadow:-6px 8px 24px rgba(0,0,0,.5);z-index:20;transform:translateX(130%)}
+#banner{position:absolute;left:0;right:0;top:42%;height:90px;background:#000;color:#FFD166;font:30px 'Special Elite';display:none;align-items:center;justify-content:center;z-index:10;letter-spacing:1px}
+#verdict{position:absolute;right:20px;top:20px;width:370px;background:#E9C46A;color:#2a1d0e;padding:20px;border-radius:4px 14px 6px 6px;box-shadow:-6px 8px 24px rgba(0,0,0,.5);z-index:10;transform:translateX(130%)}
 #verdict::before{content:'';position:absolute;left:0;top:-22px;width:130px;height:22px;background:#E9C46A;border-radius:8px 8px 0 0}
 #verdict h2{font:16px 'Special Elite';margin:0 0 8px;letter-spacing:2px}.vtop{display:flex;align-items:center;gap:14px}
 .vface{width:64px;height:78px;background:#fff;padding:5px;box-shadow:0 3px 6px rgba(0,0,0,.3)}.vface div{height:48px;display:flex;align-items:center;justify-content:center;color:#fff;font:22px 'Special Elite'}.vface small{font:700 13px Caveat;color:#222;display:block;text-align:center}
 .vconf{font:64px 'Special Elite'}.vsum{font:600 14px/1.35 Inter;margin:10px 0}
 #verdict ul{margin:6px 0;padding:0;list-style:none;font-size:13px}#verdict li.f{color:#b0121c;font-weight:600}
-#drawer{position:absolute;right:0;top:0;bottom:0;width:420px;background:#1E1A17;color:#d8cfc0;font:13px 'Courier New',monospace;padding:14px;z-index:40;transform:translateX(105%);display:flex;flex-direction:column;box-shadow:-8px 0 30px rgba(0,0,0,.6)}
+#drawer{position:absolute;right:0;top:0;bottom:0;width:420px;background:#1E1A17;color:#d8cfc0;font:13px 'Courier New',monospace;padding:14px;z-index:10;transform:translateX(105%);display:flex;flex-direction:column;box-shadow:-8px 0 30px rgba(0,0,0,.6)}
 #drawer h3{margin:0 0 10px;font-size:12px;color:#FFD166}#tree{overflow:auto;max-height:45%}.dir{margin-top:8px;color:#9b8f80}
 .file{padding:3px 4px;cursor:pointer}.file:hover{background:#2e2824}.file.sel{background:#3a322c}.file::before{content:'● ';color:#555}
 .file.added::before{color:#2A9D8F}.file.updated::before{color:#F4A261}.file.removed{color:#E63946;text-decoration:line-through}.file.removed::before{color:#E63946}
@@ -52,4 +53,4 @@ background:radial-gradient(circle at 20% 30%,#A97445 1px,transparent 2px) 0 0/23
 #tickline .tool{color:#8a8178;margin:0 14px;font-size:14px}#tickline .mem{color:#F4A261;margin:0 14px}
 .caret{width:10px;height:22px;background:#F4EBDC;animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
 #toast{position:fixed;right:20px;bottom:84px;background:#D62828;color:#fff;padding:12px 18px;border-radius:6px;font-size:14px;display:none;z-index:99}
-#cursor{position:absolute;left:0;top:0;z-index:25;pointer-events:none;width:56px;height:56px;margin:-14px 0 0 -14px}
+#cursor{position:absolute;left:0;top:0;z-index:2147483000;pointer-events:none;width:56px;height:56px;margin:-14px 0 0 -14px}
